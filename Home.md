@@ -8,5 +8,4 @@ It is *highly* recommended to go through this wiki for understanding FLARE and h
 Contents:
 * [Installation](https://github.com/Kushaalkumar-pothula/FLARE/wiki/Installation)
 * [Usage](https://github.com/Kushaalkumar-pothula/FLARE/wiki/Usage)
-* [Error Handling](https://github.com/Kushaalkumar-pothula/FLARE/wiki/Error-Handling)
 
